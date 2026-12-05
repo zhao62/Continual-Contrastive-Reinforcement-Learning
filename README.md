@@ -35,7 +35,7 @@ In real-world airline **Prognostics and Health Management (PHM)**, civil aero-en
 
 ---
 
-## 🧠 Methodology Overview (CCRL)
+## ⚙️ Methodology Overview (CCRL)
 
 To enable continual, environment-aware fault diagnosis without synthetic data augmentation, **CCRL** unifies two core modules:
 
