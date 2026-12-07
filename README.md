@@ -100,8 +100,7 @@ If you find CCRL or this paper helpful for your research, please consider citing
 
 ## 📬 Contact
 
-For academic inquiries or collaboration requests, please contact the corresponding author:  
-**Minghang Zhao** (`zhaomh@hit.edu.cn`), Harbin Institute of Technology.
+For academic inquiries or full-text PDF requests for personal, non-commercial academic use, please feel free to contact the corresponding author: Minghang Zhao (`zhaomh@hit.edu.cn`). I am always happy to share a personal copy.
 
 ---
 
