@@ -7,7 +7,7 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Accepted_Manuscript-brightgreen)](https://zhao62.github.io/Continual-Contrastive-Reinforcement-Learning/CCRL-Aero-Engine-Fault-Diagnosis-Wu-2025.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/Continual-Contrastive-Reinforcement-Learning/)
 [![Journal](https://img.shields.io/badge/Adv._Eng._Inform._(Elsevier)-2025-orange)](https://doi.org/10.1016/j.aei.2025.103297)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
